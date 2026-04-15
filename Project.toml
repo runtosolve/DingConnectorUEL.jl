@@ -1,0 +1,12 @@
+name = "DingConnectorUEL"
+uuid = "470f22c9-4779-42e6-a3b4-997a97e0d1e7"
+version = "0.1.0"
+authors = ["Cris Moen <cris.moen@runtosolve.com>"]
+
+[deps]
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+ReadWriteFind = "6e1ff3fe-52ba-4718-9baa-43b124cc059a"
+
+[compat]
+Printf = "1.11.0"
+ReadWriteFind = "0.1.0"

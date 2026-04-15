@@ -1,0 +1,4 @@
+[deps]
+DingConnectorUEL = "470f22c9-4779-42e6-a3b4-997a97e0d1e7"
+Pinching4Model = "ec1a422f-4e5c-49d2-8d10-a9864177de89"
+Serialization = "9e88b42a-f829-5b0c-bbe9-9e923198166b"
