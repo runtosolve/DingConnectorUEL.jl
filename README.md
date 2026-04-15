@@ -1,6 +1,6 @@
 # DingConnectorUEL
 
-A Julia package for generating [ABAQUS](https://www.3ds.com/products/simulia/abaqus) User Element (UEL) input files that simulate cold-formed steel (CFS) screw-fastened sheathing connections using the Pinching4 hysteretic material model.
+A Julia package for generating [ABAQUS](https://www.3ds.com/products/simulia/abaqus) User Element (UEL) input files that simulate connections using the Pinching4 hysteretic material model.
 
 ## Background
 
